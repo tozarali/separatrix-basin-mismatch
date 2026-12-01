@@ -1,0 +1,19 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store
+# LaTeX build files
+paper/*.aux
+paper/*.log
+paper/*.out
+paper/*.bbl
+paper/*.blg
+paper/*.fls
+paper/*.fdb_latexmk
+paper/*.synctex.gz
+
+# Private / not for the public repo
+docs/proof_notes_tr.md
+# Paper excluded until the AI-use statement is finalised (remove this line to publish)
+paper/
+docs/usage_tr.md
