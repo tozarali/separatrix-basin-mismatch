@@ -1,0 +1,13 @@
+\begin{tabular}{l>{\raggedright\arraybackslash}p{4.3cm}>{\raggedright\arraybackslash}p{2.7cm}r>{\raggedright\arraybackslash}p{3.3cm}}
+\toprule
+Check & Quantity & Tolerance & Pass & Worst value \\
+\midrule
+C1 & round-trip $\|\Phi_h(\Phi_{-h}(z))-z\|_\infty$ & $<10^{-10}$ & 660/660 & $8.88\times10^{-15}$ \\
+C2 & parity of crossings vs.\ end labels & 0 bad lines & 660/660 & 0 bad lines \\
+C3 & vertical vs.\ horizontal sections (400) & $<5\times10^{-4}$ & 656/660 & $8.14\times10^{-4}$ \\
+C4 & 400 vs.\ 1000 sections & $<2\times10^{-4}$ & 593/660 & $6.48\times10^{-4}$ \\
+C5 & trace vs.\ scrambled Sobol & $|z|<3$ & 652/660 & $2.84$ (passing); 8 zero-event cells \\
+C6 & reference $\Delta t$, RK4 step, horizon & $<10^{-4}$, no label change & 660/660 & $6.95\times10^{-6}$ \\
+C7 & branch symmetry ($\epsilon=0$) & $\le10^{-4}$ & 360/360 & $0$ \\
+\bottomrule
+\end{tabular}
